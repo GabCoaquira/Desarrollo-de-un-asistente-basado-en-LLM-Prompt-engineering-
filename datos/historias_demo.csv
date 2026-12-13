@@ -1,0 +1,19 @@
+id,story,acceptance_criteria,context,I,N,V,E,S,T
+H01,Como cliente quiero pagar mi pedido con tarjeta de crédito para completar mi compra sin ir a una tienda física.,"Dado un carrito con productos, cuando pago con una tarjeta válida, entonces el pedido queda confirmado y recibo un correo de confirmación.",,1,1,1,1,1,1
+H02,Como estudiante quiero consultar mis notas del semestre para saber si aprobé cada curso.,"Dado que estoy autenticado, cuando abro «Mis notas», entonces veo la nota final de cada curso del semestre actual.",,1,1,1,1,1,1
+H03,Como bibliotecario quiero registrar la devolución de un libro para actualizar su disponibilidad en el catálogo.,"Dado un préstamo activo, cuando registro la devolución, entonces el libro aparece como disponible.",,1,1,1,1,1,1
+H04,Como administrador quiero que el sistema almacene los usuarios en una tabla MySQL con índice B-tree sobre el correo.,,,1,0,0,1,1,0
+H05,Como desarrollador quiero migrar el backend a microservicios con Docker y Kubernetes.,,,1,0,0,0,0,0
+H06,Como usuario quiero gestionar mi cuenta.,,,1,1,0,0,0,0
+H07,Como usuario quiero que la aplicación sea rápida y fácil de usar.,,,1,1,0,0,1,0
+H08,"Como cliente quiero ver el estado de mi envío una vez terminada la historia «Registrar despacho», para saber cuándo llegará mi pedido.","Dado un pedido despachado, cuando abro «Mis pedidos», entonces veo su estado.",,0,1,1,1,1,1
+H09,"Como gerente quiero un sistema completo de inventario con compras, ventas, reportes, usuarios, roles y facturación electrónica para controlar mi negocio.",,,1,1,1,0,0,0
+H10,Como docente quiero descargar la lista de asistencia en PDF para entregarla a coordinación al final del mes.,"Dado un curso con alumnos, cuando pulso «Descargar PDF», entonces se genera un archivo con nombre y asistencia de cada alumno en menos de 5 segundos.",,1,1,1,1,1,1
+H11,Como cajero quiero anular una venta del día para corregir errores de digitación.,"Dado una venta registrada hoy, cuando la anulo con mi PIN, entonces el stock se restituye y queda un registro de auditoría.",,1,1,1,1,1,1
+H12,Como paciente quiero recibir un recordatorio por SMS un día antes de mi cita para no olvidarla.,"Dado una cita agendada, cuando falten 24 horas, entonces recibo un SMS con fecha, hora y consultorio.",,1,1,1,1,1,1
+H13,Como analista quiero exportar reportes.,,,1,1,0,0,1,0
+H14,"Como usuario quiero iniciar sesión, recuperar mi contraseña, editar mi perfil, cambiar mi foto y eliminar mi cuenta para administrar mis datos.",,,1,1,1,0,0,0
+H15,"Como alumno quiero matricularme en un curso solo después de que el módulo de pagos esté desplegado, para asegurar mi vacante.","Dado un curso con vacantes y pago confirmado, cuando me matriculo, entonces se reduce una vacante.",,0,1,1,1,1,1
+H16,Como vendedor quiero filtrar los productos por categoría para encontrar rápidamente lo que busca el cliente.,"Dado un catálogo con categorías, cuando selecciono una categoría, entonces se listan solo los productos de ella.",,1,1,1,1,1,1
+H17,Como cliente quiero calificar un producto que compré para ayudar a otros compradores a decidir.,,,1,1,1,1,1,0
+H18,Como administrador quiero bloquear a un usuario tras tres intentos fallidos de inicio de sesión para prevenir accesos no autorizados.,"Dado un usuario con dos intentos fallidos, cuando falla el tercero, entonces la cuenta se bloquea por 15 minutos.",,1,1,1,1,1,1
